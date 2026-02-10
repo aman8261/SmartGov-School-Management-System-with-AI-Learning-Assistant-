@@ -46,7 +46,7 @@ SmartGov Plus is a comprehensive school management platform designed to streamli
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/your-username/smartgov-plus.git
+   git clone https://github.com/aman8261/SmartGov-School-Management-System-with-AI-Learning-Assistant-.git
    cd smartgov-plus
    ```
 
